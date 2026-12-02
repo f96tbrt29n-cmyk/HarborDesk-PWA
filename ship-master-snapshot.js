@@ -12,8 +12,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "repo": "poooi/poi",
       "ref": "master",
       "path": "views/utils/game-selector/tables.ts",
-      "commit": "22e207c42a41e48fbf0c6f400b44e940b606460a",
-      "updated": "2026-11-25T02:14:58Z"
+      "commit": "c65b7c1ea41b1f52117a6ae12ad1fad727a5357a",
+      "updated": "2026-12-02T13:59:01Z"
     },
     "equipTypeSpOverrides": {
       "128": 38,
@@ -47703,26 +47703,13 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
   },
   "changes": {
     "baseline": false,
-    "from": "9881cb5169a8878cf197b1e5e414fef42f348e41",
+    "from": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
     "to": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
-    "at": "2026-11-25T02:34:04.565Z",
+    "at": "2026-12-02T15:09:58.537Z",
     "ships": {
-      "added": [
-        "750",
-        "751",
-        "752",
-        "753"
-      ],
+      "added": [],
       "removed": [],
-      "changed": [
-        "158",
-        "264",
-        "488",
-        "647",
-        "648",
-        "649",
-        "666"
-      ]
+      "changed": []
     },
     "equipment": {
       "added": [],
@@ -47730,8 +47717,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "changed": []
     },
     "exslot": {
-      "changed": true,
-      "itemRulesChanged": 10,
+      "changed": false,
+      "itemRulesChanged": 0,
       "limitShipsChanged": 0
     },
     "picker": {
