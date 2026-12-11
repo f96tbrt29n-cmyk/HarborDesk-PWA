@@ -1,0 +1,41 @@
+name: PR 152 offline Chromium diagnostic
+on:
+  push:
+    branches: [diagnostics/pr152-offline-chromium]
+    paths: ['.github/workflows/diagnose-pr152-offline.yml']
+permissions:
+  contents: read
+jobs:
+  prepared:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    container:
+      image: mcr.microsoft.com/playwright:v1.55.0-noble@sha256:b27e719ecbfef153e13fd24e8341736733bf2658b229677eb21ff57ff5d7fb29
+      options: --user 1001 --init --ipc=host
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          ref: 4570426421d08ab775bc2004e918a190690f9377
+          persist-credentials: false
+      - uses: actions/setup-node@v7.0.0
+        with:
+          node-version: '24.21.0'
+      - name: Install exact test dependency and confirm runtime
+        run: |
+          npm install --no-audit --no-fund --no-package-lock
+          git rev-parse HEAD
+          node --version
+          npx playwright --version
+          cat /etc/os-release
+      - name: Run unchanged offline specs once, without retries
+        run: npx playwright test --config=playwright.pwa-prepared.config.cjs --project=chromium
+      - name: Record completed stages (synthetic fixtures only)
+        if: always()
+        run: |
+          find test-results/pwa-prepared -name 'pwa-prepared-offline-steps.json' -print -exec cat {} \; || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pr152-offline-chromium
+          path: test-results/pwa-prepared/
+          retention-days: 5
