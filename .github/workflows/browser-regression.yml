@@ -25,7 +25,7 @@ jobs:
   smoke:
     name: Smoke / ${{ matrix.browser }} / shard ${{ matrix.shard }} of ${{ matrix.shards }}
     if: github.event_name != 'workflow_dispatch' || inputs.suite == 'smoke'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: ${{ matrix.timeout_minutes }}
     strategy:
       fail-fast: false
@@ -107,7 +107,7 @@ jobs:
   full:
     name: Full / ${{ matrix.browser }} / shard ${{ matrix.shard }}
     if: github.event_name == 'workflow_dispatch' && inputs.suite == 'full'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     strategy:
       fail-fast: false

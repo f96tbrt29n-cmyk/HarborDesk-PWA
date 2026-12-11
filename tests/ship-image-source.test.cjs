@@ -19,20 +19,21 @@ test('image rows retain every current master ID without duplicates',()=>{
  assert.equal(new Set(ids).size,ids.length);
  assert.deepEqual(ids,masterIds);
 });
-test('pinned image coverage includes every master except explicitly reviewed unavailable cards',()=>{
+test('pinned image inventory matches every current master ID and uses the pinned revision',()=>{
  const run=setup();
- // api_start2 23637be adds Sagiri Kai Ni (902). The existing gkcoi
- // c6265b1 card inventory has no 902.png (HTTP 404, 2026-10-15).
- // Keep this explicit: a new uncovered form must trigger another review.
- const uncovered=JSON.parse(run('JSON.stringify(hdShipImageRows().filter(s=>!HD_SHIP_IMAGE_SOURCE.ids.has(Number(s.id))).map(s=>Number(s.id)).sort((a,b)=>a-b))'));
- assert.deepEqual(uncovered,[902]);
- assert.equal(run('hdShipImageRows().every(s=>hdShipImageRemoteUrl(s.id)===(HD_SHIP_IMAGE_SOURCE.ids.has(Number(s.id))?HD_SHIP_IMAGE_SOURCE.baseUrl+Number(s.id)+".png":""))'),true);
+ const masterIds=JSON.parse(run('JSON.stringify(hdShipImageRows().map(s=>Number(s.id)).sort((a,b)=>a-b))'));
+ const pinnedIds=JSON.parse(run('JSON.stringify([...HD_SHIP_IMAGE_SOURCE.ids].sort((a,b)=>a-b))'));
+ assert.deepEqual(pinnedIds,masterIds);
+ assert.match(run('HD_SHIP_IMAGE_SOURCE.revision'),/^[a-f0-9]{40}$/);
+ assert.equal(run('HD_SHIP_IMAGE_SOURCE.baseUrl'),`https://raw.githubusercontent.com/Nishisonic/gkcoi/${run('HD_SHIP_IMAGE_SOURCE.revision')}/static/ship/card/`);
+ assert.equal(run('hdShipImageRows().every(s=>hdShipImageRemoteUrl(s.id)===HD_SHIP_IMAGE_SOURCE.baseUrl+Number(s.id)+".png")'),true);
  assert.notEqual(run('hdShipImageRemoteUrl(1)'),run('hdShipImageRemoteUrl(254)'));
  assert.equal(run('hdShipImageRemoteUrl(999999)'), '');
  assert.equal(run('hdShipImageVerifyStatus(1).status'),'unverified');
 });
-test('new master without a pinned card keeps its identity and image registration fallback',()=>{
+test('a master with a simulated missing card keeps its identity and image registration fallback',()=>{
  const run=setup();
+ assert.equal(run('HD_SHIP_IMAGE_SOURCE.ids.delete(902)'),true);
  assert.equal(run('hdShipImageResolve(902).name'),'狭霧改二');
  assert.equal(run('hdShipImageResolve("狭霧改二").id'),902);
  assert.equal(run('hdShipImageRemoteUrl(902)'),'');
