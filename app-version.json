@@ -1,13 +1,13 @@
 {
-  "version": "1.0.593",
-  "build": 593,
-  "releasedAt": "2026-12-11T18:16:25.405+09:00",
-  "notes": "艦これマスター自動同期。api_start2 0dc8964 / 装備picker aaf532d を反映。艦娘変更 0件 / 新装備 0件 / 装備変更 0件 / 増設ルール 0件。",
+  "version": "1.0.594",
+  "build": 594,
+  "releasedAt": "2026-12-12T18:43:32.727+09:00",
+  "notes": "艦これマスター自動同期。api_start2 0dc8964 / 装備picker ddb4093 を反映。艦娘変更 0件 / 新装備 0件 / 装備変更 0件 / 増設ルール 0件。",
   "masterChanges": {
     "baseline": false,
     "from": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
     "to": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
-    "at": "2026-12-11T09:16:25.397Z",
+    "at": "2026-12-12T09:43:32.716Z",
     "ships": {
       "added": [],
       "removed": [],
