@@ -3,8 +3,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
   "source": {
     "repo": "Tibowl/api_start2",
     "ref": "master",
-    "commit": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
-    "updated": "2026-11-24T11:30:55Z",
+    "commit": "7034ad5bd4e3382ccae7ace3279918ebbb302a3c",
+    "updated": "2026-12-18T23:47:01Z",
     "basis": "api_start2 / player equipment api_id < 1500"
   },
   "clientRules": {
@@ -12,8 +12,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "repo": "poooi/poi",
       "ref": "master",
       "path": "views/utils/game-selector/tables.ts",
-      "commit": "93bd236c9838a291b0f54c0a5c929d3530dbd170",
-      "updated": "2026-12-18T15:36:28Z"
+      "commit": "b623a875895ab6a2a24b516577abf1fbf2dacde7",
+      "updated": "2026-12-19T02:24:16Z"
     },
     "equipTypeSpOverrides": {
       "128": 38,
@@ -16944,6 +16944,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         750,
         751,
         753,
+        755,
+        756,
+        757,
         961,
         975,
         979,
@@ -16970,6 +16973,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         750,
         751,
         753,
+        755,
+        756,
+        757,
         954,
         961,
         975,
@@ -16994,6 +17000,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         316,
         951,
         961,
+        980,
         1035,
         1040
       ]
@@ -17022,6 +17029,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "shipIds": [
         564,
         648,
+        757,
         902,
         961,
         982,
@@ -17088,6 +17096,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         316,
         951,
         961,
+        980,
         1035,
         1040
       ]
@@ -17109,6 +17118,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         750,
         751,
         753,
+        755,
+        756,
+        757,
         954,
         961,
         975,
@@ -17132,6 +17144,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         750,
         751,
         753,
+        755,
+        756,
+        757,
         961,
         975,
         979,
@@ -17228,6 +17243,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "ctypes": [],
       "shipIds": [
         145,
+        757,
         902,
         961,
         982,
@@ -17244,6 +17260,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "ctypes": [],
       "shipIds": [
         145,
+        757,
         902,
         961,
         982,
@@ -17279,6 +17296,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         750,
         751,
         753,
+        755,
+        756,
+        757,
         954,
         961,
         975,
@@ -17380,6 +17400,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         437,
         557,
         656,
+        755,
         961,
         1035,
         1040
@@ -17477,6 +17498,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         750,
         751,
         753,
+        755,
+        756,
+        757,
         961,
         975,
         979,
@@ -17568,6 +17592,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "ctypes": [],
       "shipIds": [
         145,
+        757,
         902,
         961,
         982,
@@ -17600,6 +17625,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         751,
         752,
         753,
+        755,
+        756,
+        757,
         955,
         956,
         960,
@@ -17634,6 +17662,9 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         750,
         751,
         753,
+        755,
+        756,
+        757,
         954,
         961,
         975,
@@ -17669,6 +17700,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "shipIds": [
         399,
         607,
+        754,
         971,
         972,
         976,
@@ -17682,6 +17714,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "shipIds": [
         399,
         607,
+        754,
         971,
         972,
         976,
@@ -17724,6 +17757,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "shipIds": [
         564,
         648,
+        757,
         902,
         961,
         982,
@@ -17759,6 +17793,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         437,
         557,
         656,
+        755,
         961,
         1035,
         1040
@@ -22271,12 +22306,12 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         564
       ],
       "4": [
-        10,
-        11,
         66,
         220,
         524,
-        565
+        565,
+        10,
+        11
       ],
       "5": null,
       "12": null,
@@ -22547,6 +22582,70 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "46": null,
       "54": null,
       "95": null
+    },
+    "755": {
+      "1": null,
+      "5": null,
+      "12": null,
+      "14": null,
+      "15": null,
+      "17": null,
+      "20": null,
+      "21": null,
+      "23": null,
+      "24": null,
+      "27": null,
+      "29": null,
+      "30": null,
+      "33": null,
+      "36": null,
+      "37": null,
+      "39": null,
+      "43": null,
+      "54": null
+    },
+    "756": {
+      "1": null,
+      "5": null,
+      "12": null,
+      "14": null,
+      "15": null,
+      "17": null,
+      "20": null,
+      "21": null,
+      "23": null,
+      "24": null,
+      "27": null,
+      "29": null,
+      "30": null,
+      "33": null,
+      "34": null,
+      "36": null,
+      "37": null,
+      "39": null,
+      "43": null,
+      "54": null
+    },
+    "757": {
+      "1": null,
+      "5": null,
+      "12": null,
+      "14": null,
+      "15": null,
+      "17": null,
+      "20": null,
+      "21": null,
+      "23": null,
+      "24": null,
+      "27": null,
+      "29": null,
+      "30": null,
+      "33": null,
+      "36": null,
+      "37": null,
+      "39": null,
+      "43": null,
+      "54": null
     },
     "877": {
       "3": null,
@@ -23382,17 +23481,17 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
     "978": {
       "1": null,
       "2": [
+        6,
         50,
-        90,
-        6
+        90
       ],
       "4": [
-        10,
         11,
         66,
         220,
         524,
-        565
+        565,
+        10
       ],
       "12": null,
       "13": null,
@@ -23420,6 +23519,27 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "21": null,
       "23": null,
       "29": null,
+      "33": null,
+      "36": null,
+      "37": null,
+      "39": null,
+      "43": null,
+      "54": null
+    },
+    "980": {
+      "1": null,
+      "5": null,
+      "12": null,
+      "14": null,
+      "15": null,
+      "17": null,
+      "20": null,
+      "21": null,
+      "23": null,
+      "24": null,
+      "27": null,
+      "29": null,
+      "30": null,
       "33": null,
       "36": null,
       "37": null,
@@ -24138,8 +24258,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         4
       ],
       "4": [
-        524,
-        11
+        11,
+        524
       ],
       "10": null,
       "12": null,
@@ -30669,8 +30789,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "type": "駆逐艦",
       "ctype": 23,
       "sortno": 1346,
-      "afterLv": 0,
-      "afterId": 0,
+      "afterLv": 57,
+      "afterId": 757,
       "speed": 10,
       "range": 1,
       "fuel": 15,
@@ -32700,8 +32820,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "type": "駆逐艦",
       "ctype": 30,
       "sortno": 1415,
-      "afterLv": 0,
-      "afterId": 0,
+      "afterLv": 88,
+      "afterId": 980,
       "speed": 10,
       "range": 1,
       "fuel": 15,
@@ -33324,8 +33444,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "type": "駆逐艦",
       "ctype": 30,
       "sortno": 1434,
-      "afterLv": 0,
-      "afterId": 0,
+      "afterLv": 74,
+      "afterId": 755,
       "speed": 10,
       "range": 1,
       "fuel": 15,
@@ -33351,8 +33471,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "type": "駆逐艦",
       "ctype": 30,
       "sortno": 1435,
-      "afterLv": 0,
-      "afterId": 0,
+      "afterLv": 74,
+      "afterId": 756,
       "speed": 10,
       "range": 1,
       "fuel": 15,
@@ -33588,7 +33708,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         "fire": 38,
         "torp": 68,
         "aa": 59,
-        "luck": 89
+        "luck": 90
       }
     },
     "364": {
@@ -34497,8 +34617,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "type": "潜水空母",
       "ctype": 36,
       "sortno": 1499,
-      "afterLv": 0,
-      "afterId": 0,
+      "afterLv": 84,
+      "afterId": 754,
       "speed": 5,
       "range": 1,
       "fuel": 10,
@@ -36582,7 +36702,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         "fire": 41,
         "torp": 69,
         "aa": 48,
-        "luck": 99
+        "luck": 100
       }
     },
     "477": {
@@ -41817,7 +41937,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         "fire": 37,
         "torp": 0,
         "aa": 55,
-        "luck": 74
+        "luck": 75
       }
     },
     "685": {
@@ -41844,7 +41964,7 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         "fire": 35,
         "torp": 0,
         "aa": 55,
-        "luck": 84
+        "luck": 85
       }
     },
     "686": {
@@ -43705,6 +43825,117 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         "torp": 76,
         "aa": 80,
         "luck": 90
+      }
+    },
+    "754": {
+      "id": 754,
+      "name": "伊58改哨",
+      "stype": 14,
+      "type": "潜水空母",
+      "ctype": 36,
+      "sortno": 1754,
+      "afterLv": 0,
+      "afterId": 0,
+      "speed": 5,
+      "range": 1,
+      "fuel": 15,
+      "ammo": 25,
+      "slots": [
+        1,
+        1,
+        1
+      ],
+      "stats": {
+        "hp": 21,
+        "armor": 20,
+        "fire": 11,
+        "torp": 89,
+        "aa": 0,
+        "luck": 108
+      }
+    },
+    "755": {
+      "id": 755,
+      "name": "嵐改襲",
+      "stype": 2,
+      "type": "駆逐艦",
+      "ctype": 30,
+      "sortno": 1755,
+      "afterLv": 0,
+      "afterId": 0,
+      "speed": 10,
+      "range": 1,
+      "fuel": 15,
+      "ammo": 20,
+      "slots": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "hp": 33,
+        "armor": 51,
+        "fire": 68,
+        "torp": 83,
+        "aa": 53,
+        "luck": 91
+      }
+    },
+    "756": {
+      "id": 756,
+      "name": "萩風改偵",
+      "stype": 2,
+      "type": "駆逐艦",
+      "ctype": 30,
+      "sortno": 1756,
+      "afterLv": 0,
+      "afterId": 0,
+      "speed": 10,
+      "range": 1,
+      "fuel": 15,
+      "ammo": 20,
+      "slots": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "hp": 33,
+        "armor": 52,
+        "fire": 62,
+        "torp": 86,
+        "aa": 56,
+        "luck": 91
+      }
+    },
+    "757": {
+      "id": 757,
+      "name": "五月雨改補",
+      "stype": 2,
+      "type": "駆逐艦",
+      "ctype": 23,
+      "sortno": 1757,
+      "afterLv": 0,
+      "afterId": 0,
+      "speed": 10,
+      "range": 1,
+      "fuel": 15,
+      "ammo": 20,
+      "slots": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "hp": 31,
+        "armor": 50,
+        "fire": 55,
+        "torp": 81,
+        "aa": 62,
+        "luck": 80
       }
     },
     "877": {
@@ -46191,6 +46422,33 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
         "luck": 87
       }
     },
+    "980": {
+      "id": 980,
+      "name": "時津風改二",
+      "stype": 2,
+      "type": "駆逐艦",
+      "ctype": 30,
+      "sortno": 580,
+      "afterLv": 0,
+      "afterId": 0,
+      "speed": 10,
+      "range": 1,
+      "fuel": 20,
+      "ammo": 20,
+      "slots": [
+        0,
+        0,
+        0
+      ],
+      "stats": {
+        "hp": 33,
+        "armor": 51,
+        "fire": 66,
+        "torp": 90,
+        "aa": 78,
+        "luck": 78
+      }
+    },
     "981": {
       "id": 981,
       "name": "藤波改二",
@@ -47704,12 +47962,28 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
   "changes": {
     "baseline": false,
     "from": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
-    "to": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
-    "at": "2026-12-18T22:07:52.337Z",
+    "to": "7034ad5bd4e3382ccae7ace3279918ebbb302a3c",
+    "at": "2026-12-19T21:26:50.017Z",
     "ships": {
-      "added": [],
+      "added": [
+        "754",
+        "755",
+        "756",
+        "757",
+        "980"
+      ],
       "removed": [],
-      "changed": []
+      "changed": [
+        "246",
+        "322",
+        "354",
+        "355",
+        "363",
+        "399",
+        "476",
+        "684",
+        "685"
+      ]
     },
     "equipment": {
       "added": [],
@@ -47717,8 +47991,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "changed": []
     },
     "exslot": {
-      "changed": false,
-      "itemRulesChanged": 0,
+      "changed": true,
+      "itemRulesChanged": 19,
       "limitShipsChanged": 0
     },
     "picker": {

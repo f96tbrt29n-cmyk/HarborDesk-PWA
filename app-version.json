@@ -1,17 +1,33 @@
 {
-  "version": "1.0.599",
-  "build": 599,
-  "releasedAt": "2026-12-19T07:07:52.345+09:00",
-  "notes": "艦これマスター自動同期。api_start2 0dc8964 / 装備picker 93bd236 を反映。艦娘変更 0件 / 新装備 0件 / 装備変更 0件 / 増設ルール 0件。",
+  "version": "1.0.600",
+  "build": 600,
+  "releasedAt": "2026-12-20T06:26:50.027+09:00",
+  "notes": "艦これマスター自動同期。api_start2 7034ad5 / 装備picker b623a87 を反映。艦娘変更 14件 / 新装備 0件 / 装備変更 0件 / 増設ルール 19件。",
   "masterChanges": {
     "baseline": false,
     "from": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
-    "to": "0dc89640986d2d6eb1c91c5780063d37e98d541a",
-    "at": "2026-12-18T22:07:52.337Z",
+    "to": "7034ad5bd4e3382ccae7ace3279918ebbb302a3c",
+    "at": "2026-12-19T21:26:50.017Z",
     "ships": {
-      "added": [],
+      "added": [
+        "754",
+        "755",
+        "756",
+        "757",
+        "980"
+      ],
       "removed": [],
-      "changed": []
+      "changed": [
+        "246",
+        "322",
+        "354",
+        "355",
+        "363",
+        "399",
+        "476",
+        "684",
+        "685"
+      ]
     },
     "equipment": {
       "added": [],
@@ -19,8 +35,8 @@
       "changed": []
     },
     "exslot": {
-      "changed": false,
-      "itemRulesChanged": 0,
+      "changed": true,
+      "itemRulesChanged": 19,
       "limitShipsChanged": 0
     },
     "picker": {
