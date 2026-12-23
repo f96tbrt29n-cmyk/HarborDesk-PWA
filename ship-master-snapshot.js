@@ -3,8 +3,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
   "source": {
     "repo": "Tibowl/api_start2",
     "ref": "master",
-    "commit": "7034ad5bd4e3382ccae7ace3279918ebbb302a3c",
-    "updated": "2026-12-18T23:47:01Z",
+    "commit": "0ef033fc7a6dabf60cc54fb8c7b1656392b28074",
+    "updated": "2026-12-23T10:31:41Z",
     "basis": "api_start2 / player equipment api_id < 1500"
   },
   "clientRules": {
@@ -12,8 +12,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
       "repo": "poooi/poi",
       "ref": "master",
       "path": "views/utils/game-selector/tables.ts",
-      "commit": "c25728c20ec335f57ced2bc31a500edc27709311",
-      "updated": "2026-12-22T17:14:03Z"
+      "commit": "ce2fd3a8a59ab2c6aae77bc59d4e05dfb474bb98",
+      "updated": "2026-12-23T09:12:21Z"
     },
     "equipTypeSpOverrides": {
       "128": 38,
@@ -47962,8 +47962,8 @@ window.HD_KANCOLLE_MASTER_SNAPSHOT={
   "changes": {
     "baseline": false,
     "from": "7034ad5bd4e3382ccae7ace3279918ebbb302a3c",
-    "to": "7034ad5bd4e3382ccae7ace3279918ebbb302a3c",
-    "at": "2026-12-22T23:14:57.009Z",
+    "to": "0ef033fc7a6dabf60cc54fb8c7b1656392b28074",
+    "at": "2026-12-23T23:10:07.777Z",
     "ships": {
       "added": [],
       "removed": [],
