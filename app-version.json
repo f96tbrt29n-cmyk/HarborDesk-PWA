@@ -1,13 +1,13 @@
 {
-  "version": "1.0.605",
-  "build": 605,
-  "releasedAt": "2026-12-25T08:02:21.157+09:00",
-  "notes": "艦これマスター自動同期。api_start2 0ef033f / 装備picker e5beab7 を反映。艦娘変更 0件 / 新装備 0件 / 装備変更 0件 / 増設ルール 0件 / picker位置制限変更。",
+  "version": "1.0.606",
+  "build": 606,
+  "releasedAt": "2026-12-26T08:01:22.987+09:00",
+  "notes": "艦これマスター自動同期。api_start2 0ef033f / 装備picker c20360e を反映。艦娘変更 0件 / 新装備 0件 / 装備変更 0件 / 増設ルール 0件。",
   "masterChanges": {
     "baseline": false,
     "from": "0ef033fc7a6dabf60cc54fb8c7b1656392b28074",
     "to": "0ef033fc7a6dabf60cc54fb8c7b1656392b28074",
-    "at": "2026-12-24T23:02:21.149Z",
+    "at": "2026-12-25T23:01:22.976Z",
     "ships": {
       "added": [],
       "removed": [],
@@ -24,8 +24,8 @@
       "limitShipsChanged": 0
     },
     "picker": {
-      "changed": true,
-      "slotRulesChanged": 1,
+      "changed": false,
+      "slotRulesChanged": 0,
       "overrideChanged": 0
     }
   }
